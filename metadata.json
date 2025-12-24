@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Chat Clone",
+  "description": "A high-performance React-based chatbot clone of Google Gemini, featuring a sleek UI, markdown support, and real-time streaming responses.",
+  "requestFramePermissions": []
+}
